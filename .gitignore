@@ -1,0 +1,58 @@
+# Model weights (too large for git)
+model_weights/
+*.safetensors
+*.bin
+*.pt
+*.pth
+optimizer.pt
+
+# Training outputs
+output/
+checkpoints/
+
+# Images (large binary files)
+data/1536/images/
+*.jpg
+*.jpeg
+*.png
+*.bmp
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.eggs/
+*.egg-info/
+dist/
+build/
+
+# Logs
+*.log
+bert_debug.log
+wandb/
+
+# Temporary
+.cache/
+/tmp/
+*.swp
+*.swo
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Conda
+*.yml.bak
+
+# CSV results (generated, not source)
+*.csv
+
+# Submission artifacts
+submission.zip
+ForFinalPhase_Evaluation/
+eval_data_piqa/
+pixel_comparison/
