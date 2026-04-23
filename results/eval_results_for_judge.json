@@ -1,0 +1,102 @@
+[
+    {
+        "id": 1,
+        "ground_truth_reasoning": "Background Sharpness: Both Image A (Left) and Image B (Right) exhibit comparable overall clarity in the grassy background region; however, Image B (Right) demonstrates lower sharpness, which contributes to a more natural appearance.\nBackground Texture: The texture details in the grassy areas are similarly preserved in both images, but Image B (Right) presents a softer, less artificially sharpened texture, enhancing its natural look.",
+        "model_reasoning": "Global Sharpness: Image A (Left) exhibits superior overall sharpness compared to Image B (Right), particularly in fine details such as tree bark and grass blades.\nGlobal Noise: Image A (Left) shows less noticeable noise, resulting in cleaner textures, while Image B (Right) appears to have more visible noise artifacts.\nGlobal Texture: Image A (Left) preserves finer texture details across the entire scene, including the wet wooden path and foliage, whereas Image B (Right) lacks this level of detail.",
+        "ground_truth_answer": "B",
+        "model_answer": "A",
+        "is_correct": false,
+        "bleu_score": 0.05203316086784814,
+        "rouge_score": 0.2836879432624113
+    },
+    {
+        "id": 2,
+        "ground_truth_reasoning": "Global Texture: Image A/Left exhibits superior high-frequency texture detail in the lace dress, while Image B/Right shows slight over-sharpening and smoother skin tones, reducing overall realism.\nHair Sharpness: Image A/Left presents sharper hair edges with no visible smearing, whereas Image B/Right has less defined hair details.\nMid-Tone Noise: Image A/Left demonstrates finer noise distribution in mid-to-dark areas, contributing to better image fidelity; Image B/Right appears to have less natural noise handling.",
+        "model_reasoning": "Face Texture: Image A (Left) exhibits more natural skin texture with finer details, while Image B (Right) appears slightly smoother and less detailed.\nFace Sharpness: Image A (Left) shows higher sharpness in facial features, whereas Image B (Right) has lower sharpness, resulting in a softer appearance.\nFace Noise: Image A (Left) has less visible noise, contributing to a cleaner look, while Image B (Right) shows more noise, particularly in shadow areas.",
+        "ground_truth_answer": "A",
+        "model_answer": "A",
+        "is_correct": true,
+        "bleu_score": 0.029821485411714,
+        "rouge_score": 0.41830065359477125
+    },
+    {
+        "id": 3,
+        "ground_truth_reasoning": "Sharpness: Image A (Left) clearly exhibits higher sharpness on the face, clothing, arms, and the chair in the background, as notably observed. Although no obvious smoothing or blurring is applied, the excessive sharpness appears unnatural and undesirable. Therefore, we prefer Image B (Right).",
+        "model_reasoning": "Face Texture: Image A (Left) exhibits more natural skin texture with finer details, while Image B (Right) appears slightly smoother and less detailed.\nFace Sharpness: Image A (Left) shows higher sharpness in facial features, whereas Image B (Right) has lower sharpness, resulting in a softer appearance.\nFace Noise: Image A (Left) has less visible noise in the facial region, contributing to a cleaner look, while Image B (Right) shows more noise, which can reduce perceived image quality.",
+        "ground_truth_answer": "B",
+        "model_answer": "A",
+        "is_correct": false,
+        "bleu_score": 0.04681465470242609,
+        "rouge_score": 0.19999999999999998
+    },
+    {
+        "id": 4,
+        "ground_truth_reasoning": "Global Texture: Both images exhibit good texture clarity overall.\nHair Sharpness: Image B (Right) shows higher sharpness in hair details, with individual strands being more distinct.\nFace Sharpness: Image B (Right) demonstrates higher sharpness in facial features, particularly in fine skin textures and high-contrast areas.\nFinal Decision: Despite Image B's superior sharpness in hair and face, the evaluator selects Image A (Left), possibly due to a preference for more natural or balanced sharpness, or other unmentioned attributes like color, noise, or overall aesthetic.",
+        "model_reasoning": "Face Texture: Image A (Left) exhibits more natural skin texture with finer details, while Image B (Right) appears smoother and less detailed.\nFace Sharpness: Image A (Left) shows higher sharpness in facial features, whereas Image B (Right) has lower sharpness and appears softer.\nFace Noise: Image A (Left) has less visible noise, resulting in cleaner skin, while Image B (Right) shows more noise, particularly in shadow areas.",
+        "ground_truth_answer": "A",
+        "model_answer": "A",
+        "is_correct": true,
+        "bleu_score": 0.1349114040232425,
+        "rouge_score": 0.34210526315789475
+    },
+    {
+        "id": 5,
+        "ground_truth_reasoning": "Face Texture: In the transition regions between shadows and highlights on the face, Image A (Left) exhibits uniform and well-preserved fine details, whereas Image B (Right) shows significant loss of detail in the highlight areas, resulting in a flat and less textured appearance.",
+        "model_reasoning": "Face Texture: Image A (Left) exhibits more natural and detailed skin texture, while Image B (Right) appears slightly over-smoothed or less detailed.\nFace Sharpness: Image A (Left) shows higher sharpness in facial features, whereas Image B (Right) has lower sharpness, resulting in a softer appearance.\nFace Noise: Image A (Left) has less visible noise in the facial region, contributing to a cleaner look, while Image B (Right) may have more noise or artifacts.",
+        "ground_truth_answer": "A",
+        "model_answer": "A",
+        "is_correct": true,
+        "bleu_score": 0.09234969467401902,
+        "rouge_score": 0.288135593220339
+    },
+    {
+        "id": 6,
+        "ground_truth_reasoning": "Face Sharpness: Image B/Right exhibits superior sharpness in facial features, with more defined skin texture and clearer contours around the neck and face compared to Image A/Left.\nHair Texture: Image B/Right demonstrates better hair detail and\u89e3\u6790\u529b (resolution), showing finer strands and more natural texture, whereas Image A/Left appears slightly softer and less detailed.\nGlobal Sharpness: Overall, Image B/Right presents a higher level of clarity and detail across the entire image, contributing to a more refined visual perception.",
+        "model_reasoning": "Face Texture: Image A (Left) exhibits more natural and detailed skin texture, while Image B (Right) shows signs of over-smoothing or artificial enhancement, particularly in the mid-to-dark regions of the face, leading to a loss of fine details.\nFace Sharpness: Image A (Left) demonstrates superior sharpness and clarity in facial features, whereas Image B (Right) appears softer and less defined.\nFace Noise: Image A (Left) has lower noise levels, resulting in cleaner skin appearance, while Image B (Right) shows higher noise, contributing to a less refined look.",
+        "ground_truth_answer": "B",
+        "model_answer": "A",
+        "is_correct": false,
+        "bleu_score": 0.06207392503097599,
+        "rouge_score": 0.3255813953488372
+    },
+    {
+        "id": 7,
+        "ground_truth_reasoning": "Text (RANDN CITY sign on Ferris wheel): Sharpness - Image A (Left) exhibits sharper text edges with intact high-frequency details and no visible smearing, whereas Image B (Right) shows slight blurring and artifacts, particularly in mid-dark regions where lower signal-to-noise ratio reduces realism.",
+        "model_reasoning": "Global Sharpness: Image A (Left) exhibits superior overall sharpness compared to Image B (Right), particularly in fine details such as the text on the Ferris wheel and the architectural elements of the buildings.\nGlobal Noise: Image A (Left) shows less noise and more uniform texture, while Image B (Right) appears to have more visible noise artifacts, especially in darker regions.\nGlobal Texture: Image A (Left) preserves finer textures across the scene, including the intricate patterns of the Ferris wheel and the details of the miniature cityscape, whereas Image B (Right) lacks this level of detail.",
+        "ground_truth_answer": "A",
+        "model_answer": "A",
+        "is_correct": true,
+        "bleu_score": 0.06108785112237147,
+        "rouge_score": 0.19858156028368792
+    },
+    {
+        "id": 8,
+        "ground_truth_reasoning": "Face Texture: Image A (Left) exhibits richer and more uniform texture details, while Image B (Right) appears sharp at first glance but shows unnatural black-and-white edges.\nClothing Sharpness: Image A (Left) shows slight softness in the clothing, whereas Image B (Right) is sharper with higher sharpness, potentially leading to over-sharpening artifacts.\nGlobal Perception: Neither image is definitively superior; Image A (Left) prioritizes natural realism, while Image B (Right) sacrifices some natural sharpness for enhanced clarity under constrained input conditions.",
+        "model_reasoning": "Face Texture: Image A (Left) exhibits noticeable smearing artifacts in the facial region, particularly around the eyes and cheeks, indicating poor texture preservation. Image B (Right) shows more natural and detailed skin texture with fewer artifacts.\nFace Sharpness: Image A (Left) has lower overall sharpness, with blurred details in the facial features. Image B (Right) demonstrates higher sharpness, with clearer and more defined facial contours.\nFace Noise: Image A (Left) contains visible noise in the facial area, contributing to a grainy appearance. Image B (Right) has less noise, resulting in a cleaner and smoother skin texture.",
+        "ground_truth_answer": "A",
+        "model_answer": "B",
+        "is_correct": false,
+        "bleu_score": 0.13417503498888236,
+        "rouge_score": 0.33707865168539325
+    },
+    {
+        "id": 9,
+        "ground_truth_reasoning": "Face Texture: In the shadowed areas of the face, Image B (Right) exhibits noticeable smoothing artifacts, resulting in a loss of fine texture details and an overly smooth, unnatural skin appearance. In contrast, Image A (Left) maintains a more balanced level of noise and detail, preserving natural skin texture and realism.",
+        "model_reasoning": "Face Texture: Image A (Left) exhibits noticeable smearing artifacts on the face, particularly around the skin, while Image B (Right) shows more natural skin texture with less smearing.\nFace Sharpness: Image A (Left) has lower overall sharpness, resulting in a softer appearance, whereas Image B (Right) demonstrates higher sharpness and better definition.\nFace Noise: Image A (Left) contains more visible noise, especially in darker areas, while Image B (Right) presents cleaner, less noisy skin.\nFace Artifacts: Image A (Left) suffers from significant smearing and loss of fine detail, while Image B (Right) preserves more facial details and structure.",
+        "ground_truth_answer": "A",
+        "model_answer": "B",
+        "is_correct": false,
+        "bleu_score": 0.056741383481244995,
+        "rouge_score": 0.26845637583892623
+    },
+    {
+        "id": 10,
+        "ground_truth_reasoning": "Global Sharpness: Image A (Left) exhibits superior overall sharpness compared to Image B (Right), with clearer details across the entire scene.\nBackground Texture: In the background, particularly in the foliage, Image A demonstrates better texture preservation and contrast, revealing finer leaf patterns and structure, whereas Image B appears softer and less detailed.\nText Clarity: For distant small text elements, such as the signage in the background, Image A shows better resolution and legibility, indicating stronger fine-detail rendering capability.",
+        "model_reasoning": "Global Sharpness: Image A (Left) exhibits superior overall sharpness compared to Image B (Right), with finer details and clearer textures visible across the entire scene.\nGlobal Noise: Image A (Left) demonstrates better noise control, resulting in a cleaner and more natural appearance, whereas Image B (Right) shows noticeable noise artifacts, particularly in mid-to-dark regions.\nGlobal Texture: Image A (Left) preserves richer and more detailed textures, especially in the duck's facial features and clothing, while Image B (Right) appears less detailed and slightly blurred.\nGlobal Artifacts: Image A (Left) shows minimal or no visible compression or processing artifacts, while Image B (Right) exhibits some smearing or loss of fine detail, likely due to aggressive noise reduction or sharpening.",
+        "ground_truth_answer": "A",
+        "model_answer": "A",
+        "is_correct": true,
+        "bleu_score": 0.18636919202439894,
+        "rouge_score": 0.38190954773869346
+    }
+]
